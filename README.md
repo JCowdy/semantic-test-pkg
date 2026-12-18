@@ -17,3 +17,5 @@ Publishes [jcowdy-semantic-test-pkg](https://www.npmjs.com/settings/jcowdy/packa
 ## Publishing
 * Automatically publishes to the npm registry using the [relase workflow](./github/workflows/release.yml).
 * Only changes to the master branch are published.
+
+* ...
